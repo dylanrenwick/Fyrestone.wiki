@@ -1,4 +1,4 @@
-##Getting Started
+## Getting Started
 
 In order to begin using Fyrestone, you're going to need to find some Fyrestone Ore in the world.
 
@@ -16,7 +16,7 @@ Then simply throw both Fyrestone ingots into the circle with your Iron sword to 
 
 This sword has a damage and speed equivalent to that of Iron, but a higher durability and, more importantly, it sets any mob you hit with it on fire! Great for killing pigs.
 
-###Progression
+### Progression
 
 Unfortunately, in order to create any other cool swords, you're going to need an Alchemy Ritual Circle created from a Waterstone shard, which is a little tricky, as you need to perform an Alchemy Ritual in order to get Waterstone shards.  
 This means you're going to need to somehow force the Metallurgy circle to perform basic Alchemy, and this requires a Fyrestone Catalyst.
@@ -40,7 +40,7 @@ However, this hasn't unlocked any new swords just yet, but if you create another
 
 Again the process for creating this circle is the same as the previous 2, and this will unlock the easy recipe for Earthstone shards: 1 Fyrestone shard and 1 Dirt block in the Imbuing circle.
 
-###New Swords
+### New Swords
 Now it's time to make some more awesome swords!
 Firstly, you'll need to go exploring and find a Mystical Orb. This is a mysterious item that spawns in Dungeons, Blacksmiths and Jungle Temples, as well as being a rare drop from Endermen.
 
@@ -57,4 +57,4 @@ Repeat this process to get another one, then throw both Essences and the Mystica
 Finally, throw this into the Imbuing circle with an Earthstone Cleaver to create the Plagueblade; A sword that poisons those it cuts.  
 Alternatively, throw the core into the Imbuing circle with a Fyrestone Blade to create Flamevenom; A sword that both poisons and burns enemies, albeit only for a short time.
 
-##More content coming soon!
+## More content coming soon!
